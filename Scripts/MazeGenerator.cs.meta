@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 12f16b8b97f8a5e4a9f4eee74eebc2aa
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - wallPrefab: {fileID: 984588207772736736, guid: d3354f65ea930d145af8adec35dea639, type: 3}
+  - doorPrefab: {fileID: 3513420687729720309, guid: 7c4cce98daf7e814294c5787362a9ee7, type: 3}
+  - mazeParent: {instanceID: 0}
+  - unlockedMaterial: {fileID: 2100000, guid: f084e105eaac6e44eb26ccadffb38ff8, type: 2}
+  - lockedMaterial: {fileID: 2100000, guid: 7bc7fc479e38db8499c926a8c86c83ee, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
